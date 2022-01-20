@@ -5,9 +5,8 @@ Welcome to the BI_DS_AI_ML wiki!
 * Install Jupyter notebook:  "pip install notebook" from cmd prompt
 * Clone the Repository to the specific Directory using the cmd "git clone https://github.com/sandeeprao003/BI_DS_AI_ML.git D:\DataScience"
 * Connect jupyter notebook to cloned Folder using the cmd "jupyter notebook --notebook-dir=D:\DataScience"
-
-Install Pandas using the command : "C:\Users\Sandeep Rao\AppData\Local\Programs\Python\Python310"
-Install sklearn package using the command : " pip install -U scikit-learn"
+* Install Pandas using the command : "C:\Users\Sandeep Rao\AppData\Local\Programs\Python\Python310"
+* Install sklearn package using the command : " pip install -U scikit-learn"
 
 
 
