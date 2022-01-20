@@ -1,7 +1,5 @@
 Welcome to the BI_DS_AI_ML wiki!
 
-Setting up Development environment using Jupiter Notebook and Github 
-
 * Installing Python3.10.2: download the executable from website and click on the installer
 * Installing pip on windows : run "Users\Sandeep Rao\AppData\Local\Programs\Python\Python310>py get-pip.py" from cmd prompt
 * Install Jupyter notebook:  "pip install notebook" from cmd prompt
