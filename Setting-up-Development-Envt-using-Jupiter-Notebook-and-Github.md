@@ -10,6 +10,7 @@ Connecting jupyter to Github : [Connecting Jupyter to Github](https://towardsdat
 * Install Pandas using the command : "C:\Users\Sandeep Rao\AppData\Local\Programs\Python\Python310"
 * Install sklearn package using the command : " pip install -U scikit-learn"
 * Install matplotlib using the cmd: "pip install matplotlib"
+* Install seaborn using the cmd: "pip install seaborn"
 
 
 
