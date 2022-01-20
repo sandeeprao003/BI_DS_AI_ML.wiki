@@ -1,5 +1,7 @@
 Welcome to the BI_DS_AI_ML wiki!
 
+Connecting jupyter to Github : [Connecting Jupyter to Github](https://towardsdatascience.com/how-to-use-git-github-with-jupyter-notebook-7144d6577b44)
+
 * Installing Python3.10.2: download the executable from website and click on the installer
 * Installing pip on windows : run "Users\Sandeep Rao\AppData\Local\Programs\Python\Python310>py get-pip.py" from cmd prompt
 * Install Jupyter notebook:  "pip install notebook" from cmd prompt
