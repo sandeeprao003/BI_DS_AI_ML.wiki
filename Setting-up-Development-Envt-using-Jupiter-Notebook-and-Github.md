@@ -9,6 +9,7 @@ Connecting jupyter to Github : [Connecting Jupyter to Github](https://towardsdat
 * Connect jupyter notebook to cloned Folder using the cmd "jupyter notebook --notebook-dir=D:\DataScience"
 * Install Pandas using the command : "C:\Users\Sandeep Rao\AppData\Local\Programs\Python\Python310"
 * Install sklearn package using the command : " pip install -U scikit-learn"
+Install matplotlib using the cmd: "pip install matplotlib"
 
 
 
