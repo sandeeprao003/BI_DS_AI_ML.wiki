@@ -13,6 +13,7 @@ Ensemble Techniques:
    Ex:Random Forest uses this concept and goes step ahead by randomly choosing a subset of feature and sample to make the splits while training
 
 * BOOSTING -> Sequential Technique. The following Algorithm will be trained to residual of the first Algorithm thus give higher weights to those observations that were poorly predicted to the previous model. This is focused on reducing BIAS and Boosting is prone to over-fitting. So parameter tuning becomes crucial to avoid over-fitting. 
+   Ex:XGBoost, GBM, ADABOOST, etc
 
 
 
