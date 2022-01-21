@@ -21,7 +21,9 @@ Ensemble Techniques:
    The top model model can also be replaced with simpler formula like Averaging, Majority vote, Weighted Average.
 
 Ensemble Models can be used to capture Linear and simple as well Non-linear complex relationships in the data. 
- 
+
+Implementing Ensemble model using CARET Package in R-Studio: (Classification and Regression Training). This package provides uniform interface for Data splitting, Pre-processing, Feature Selection, Variable importance Estimation. 
+* CARET mainly used for Supervised Learning. 
 
 
 
