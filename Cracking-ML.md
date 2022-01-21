@@ -19,6 +19,8 @@ Ensemble Techniques:
       - 1: Individual Models fulfills particular accuracy criteria 
       - 2: Model Predictions of individuals are not highly co-related with predictions of other models
    The top model model can also be replaced with simpler formula like Averaging, Majority vote, Weighted Average.
+
+Ensemble Models can be used to capture Linear and simple as well Non-linear complex relationships in the data. 
  
 
 
