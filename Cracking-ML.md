@@ -18,6 +18,8 @@ Ensemble Techniques:
 * STACKING: Stacking multiple layer of ML models.Each Models passes its prediction to top model above and top layer model takes decision based on output of models below it. The two criteria for selecting the model are two: 
       - 1: Individual Models fulfills particular accuracy criteria 
       - 2: Model Predictions of individuals are not highly co-related with predictions of other models
+   The top model model can also be replaced with simpler formula like Averaging, Majority vote, Weighted Average.
+ 
 
 
 
