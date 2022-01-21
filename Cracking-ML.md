@@ -25,6 +25,9 @@ Ensemble Models can be used to capture Linear and simple as well Non-linear comp
 Implementing Ensemble model using CARET Package in R-Studio: (Classification and Regression Training). This package provides uniform interface for Data splitting, Pre-processing, Feature Selection, Variable importance Estimation. 
 * CARET mainly used for Supervised Learning. 
 
+R- Studio Setup: 
+* Install CARET in RStudio using the command:  install.packages("caret", dependencies = c("Depends", "Suggests"))
+* Downloaded packages are in 'C:\Users\Sandeep Rao\AppData\Local\Temp\RtmpiQGHzi\downloaded_packages’ folder
 
 
 
