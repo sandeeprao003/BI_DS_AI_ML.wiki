@@ -15,6 +15,8 @@ Ensemble Techniques:
 * BOOSTING -> Sequential Technique. The following Algorithm will be trained to residual of the first Algorithm thus give higher weights to those observations that were poorly predicted to the previous model. This is focused on reducing BIAS and Boosting is prone to over-fitting. So parameter tuning becomes crucial to avoid over-fitting. 
    Ex:XGBoost, GBM, ADABOOST, etc
 
+* STACKING: Stacking multiple layer of ML models.Each Models passes its prediction to top model above and top layer model takes decision based on output of models below it. 
+
 
 
 
